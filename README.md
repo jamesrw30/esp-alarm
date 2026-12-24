@@ -11,6 +11,22 @@ There is no source code here.
 
 Newest first. Send `/status` to the bot to see which version the box has.
 
+### v0.1.5 (24 December 2026)
+
+Put on by cable, so there is no update file for it.
+
+- `/update` on its own finds the newest version, so there's nothing to copy.
+  Links from anywhere but the alarm's own updates page are refused.
+- An alarm is repeated every minute, up to 10 times, until someone taps
+  "Seen it".
+- After an alarm has been turned off, Status and Arm say it needs resetting at
+  the keypad. Before, they said it was still going off, or something was open.
+- Status no longer says "something's open" while the alarm is on, and shows no
+  panel readings when it can't see the alarm.
+- Easy PINs such as 1234 are refused.
+- On the setup page, adding a person takes a second tap instead of a pop-up,
+  which some phones block.
+
 ### v0.1.4 (24 December 2026)
 
 Put on by cable, so there is no update file for it.
