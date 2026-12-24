@@ -11,6 +11,14 @@ There is no source code here.
 
 Newest first. Send `/status` to the bot to see which version the box has.
 
+### v0.1.4 (24 December 2026)
+
+Put on by cable, so there is no update file for it.
+
+- When a loose wire is fixed, the box says how the alarm stands now. Before, an
+  alarm or power cut that began while the wire was off was never mentioned.
+- More replies in plain English.
+
 ### v0.1.3 (24 December 2026)
 
 Put on by cable, so there is no update file for it.
