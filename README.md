@@ -13,7 +13,7 @@ Newest first. Send `/status` to the bot to see which version the box has.
 
 ### v0.1.5 (24 December 2026)
 
-Put on by cable, so there is no update file for it.
+The latest update file.
 
 - `/update` on its own finds the newest version, so there's nothing to copy.
   Links from anywhere but the alarm's own updates page are refused.
@@ -44,8 +44,6 @@ Put on by cable, so there is no update file for it.
   from Telegram.
 
 ### v0.1.2 (24 December 2026)
-
-The latest update file.
 
 - The bot's messages are rewritten in plain English.
 - The bot tells you when it has dropped your last request because you sent
