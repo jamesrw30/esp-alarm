@@ -11,9 +11,17 @@ There is no source code here.
 
 Newest first. Send `/status` to the bot to see which version the box has.
 
-### v0.1.5 (24 December 2026)
+### v0.1.6 (24 December 2026)
 
 The latest update file.
+
+- `/log` sends one file with everything needed to find a fault from afar: status,
+  network, settings, events and the log. It has no PIN or passwords in it.
+- The log now survives a crash or restart (not a power cut).
+- After a crash, the box records what went wrong and where.
+- Restarts show their time in the history, instead of "boot+0s".
+
+### v0.1.5 (24 December 2026)
 
 - `/update` on its own finds the newest version, so there's nothing to copy.
   Links from anywhere but the alarm's own updates page are refused.
